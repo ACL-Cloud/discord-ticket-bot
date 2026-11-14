@@ -1,0 +1,302 @@
+{
+  "common": {
+    "none": "Keine",
+    "yes": "Ja",
+    "no": "Nein",
+    "off": "Aus"
+  },
+  "choices": {
+    "channel": "Privater Kanal",
+    "thread": "Privater Thread",
+    "inherit": "Servereinstellung",
+    "keep": "Kanal behalten (gesperrt)",
+    "delete": "Kanal löschen",
+    "buttons": "Buttons",
+    "menu": "Auswahlmenü"
+  },
+  "console": {
+    "starting": "{name} startet: {commands} Befehle ({subcommands} mit Unterbefehlen), Standardsprache {language}.",
+    "dryRun": "Testlauf OK: Konfiguration, Übersetzungen und Befehle sind gültig. Datenordner: {dir}. Setze DISCORD_TOKEN und führe \"npm start\" aus, um online zu gehen.",
+    "noToken": "DISCORD_TOKEN fehlt. Kopiere .env.example nach .env und füge dein Bot-Token ein (Discord Developer Portal > deine Anwendung > Bot > Reset Token).",
+    "badToken": "Discord hat das Token abgelehnt. Setze es im Developer Portal zurück (Bot > Reset Token) und aktualisiere dann DISCORD_TOKEN.",
+    "intents": "Discord hat den Message Content Intent abgelehnt. Aktiviere \"Message Content Intent\" im Developer Portal (deine Anwendung > Bot > Privileged Gateway Intents), speichere und starte den Bot neu.",
+    "ready": "Angemeldet als {tag}, auf {guilds} Server(n).",
+    "invite": "Einladungslink: {url}",
+    "commandsGuild": "{count} Slash-Befehle auf {guild} registriert (sofort).",
+    "commandsGlobal": "{count} Slash-Befehle global registriert (beim ersten Mal kann es ein paar Minuten dauern, bis sie erscheinen).",
+    "commandsFailed": "Die Slash-Befehle konnten nicht registriert werden:",
+    "stopping": "Wird beendet ({signal}), Daten werden gespeichert..."
+  },
+  "audit": {
+    "open": "Ticket #{number} geöffnet von {user}",
+    "delete": "Ticket #{number} gelöscht"
+  },
+  "help": {
+    "title": "{name}: Befehle",
+    "intro": "Mitglieder öffnen Tickets über ein Panel. Das Team antwortet, übernimmt, schließt und öffnet sie wieder. Starte mit `/setup`, füge Kategorien mit `/category add` hinzu und poste dann ein Panel mit `/panel`.",
+    "linksTitle": "Links",
+    "links": "Quellcode (MIT): {repo}\nKostenloses Bot-Hosting: {hosting}"
+  },
+  "setup": {
+    "title": "Ticket-Bot ist bereit",
+    "done": "Team-Rolle: {role}\nLog-Kanal: {channel}\n\nNächste Schritte:\n1. `/category add`, um Kategorien zu erstellen (optional).\n2. `/panel` in dem Kanal, in dem Mitglieder Tickets öffnen sollen.\n3. `/config show`, um alle Einstellungen zu sehen.",
+    "missing": "Dem Bot fehlen diese Berechtigungen: {perms}. Gib sie seiner Rolle, sonst lassen sich keine Tickets öffnen."
+  },
+  "config": {
+    "title": "Ticket-Einstellungen",
+    "saved": "Gespeichert.",
+    "default": "Standard",
+    "sameAsLogs": "Wie Log-Kanal",
+    "hours": "nach {hours} h ohne Aktivität",
+    "fields": {
+      "language": "Sprache",
+      "mode": "Ticket-Typ",
+      "maxOpen": "Offene Tickets pro Mitglied",
+      "staff": "Team-Rollen",
+      "logs": "Log-Kanal",
+      "transcripts": "Transkript-Kanal",
+      "parent": "Discord-Kategorie für Tickets",
+      "autoClose": "Automatisch schließen",
+      "feedback": "Nach Bewertung fragen",
+      "dmTranscript": "Transkript per DM senden",
+      "pingStaff": "Team bei neuen Tickets pingen",
+      "closeAction": "Wenn ein Ticket geschlossen wird",
+      "nameFormat": "Kanalname"
+    }
+  },
+  "category": {
+    "empty": "Noch keine Kategorie. Panels zeigen einen einzigen Button \"Ticket öffnen\". Erstelle eine mit `/category add`.",
+    "listTitle": "Ticket-Kategorien",
+    "staff": "Team",
+    "serverStaff": "Team-Rollen des Servers",
+    "mode": "Typ",
+    "parent": "Discord-Kategorie",
+    "questions": "Formular",
+    "created": "Kategorie **{name}** erstellt. Poste ein neues Panel mit `/panel`, damit sie erscheint.",
+    "updated": "Kategorie **{name}** aktualisiert. Bereits gepostete Panels übernehmen die Änderung beim nächsten Klick.",
+    "removed": "Kategorie **{name}** entfernt. Poste ein neues Panel mit `/panel`, um die Buttons zu aktualisieren."
+  },
+  "panel": {
+    "title": "Support",
+    "description": "Brauchst du Hilfe? Klicke unten auf den Button, um ein privates Ticket mit dem Team zu öffnen.",
+    "descriptionCategories": "Brauchst du Hilfe? Wähle unten das Thema deiner Anfrage, um ein privates Ticket mit dem Team zu öffnen.",
+    "button": "Ticket öffnen",
+    "placeholder": "Thema wählen",
+    "pickTitle": "Ticket öffnen",
+    "pick": "Wähle das Thema deiner Anfrage.",
+    "sent": "Panel in {channel} gepostet."
+  },
+  "modal": {
+    "title": "Neues Ticket: {category}",
+    "closeTitle": "Ticket schließen",
+    "closeLabel": "Grund (optional)"
+  },
+  "buttons": {
+    "close": "Schließen",
+    "claim": "Übernehmen",
+    "unclaim": "Freigeben",
+    "reopen": "Wieder öffnen",
+    "transcript": "Transkript",
+    "delete": "Löschen",
+    "keep": "Offen lassen"
+  },
+  "ticket": {
+    "title": "Ticket #{number}",
+    "topic": "Ticket #{number} von {user} - {category}",
+    "welcome": "Hallo {user}, danke für deine Nachricht. Beschreibe dein Anliegen so genau wie möglich: Ein Teammitglied antwortet dir bald hier.",
+    "categoryFooter": "Kategorie: {category}",
+    "opened": "Dein Ticket ist offen: {channel}",
+    "claimed": "{user} kümmert sich jetzt um dieses Ticket.",
+    "unclaimed": "{user} hat dieses Ticket freigegeben. Jedes Teammitglied kann es übernehmen.",
+    "closedTitle": "Ticket geschlossen",
+    "closedBy": "Geschlossen von {user}.",
+    "reason": "Grund: {reason}",
+    "deleting": "Dieser Kanal wird in wenigen Sekunden gelöscht.",
+    "reopenedTitle": "Ticket wieder geöffnet",
+    "reopenedBy": "Wieder geöffnet von {user}.",
+    "added": "{user} wurde von {by} zum Ticket hinzugefügt.",
+    "removed": "{user} wurde von {by} aus dem Ticket entfernt.",
+    "transcriptReady": "Transkript mit {count} Nachrichten.",
+    "noteSaved": "Notiz gespeichert. Sie ist nur für das Team sichtbar (Logs und Team-Transkript).",
+    "closeDone": "Ticket geschlossen.",
+    "claimDone": "Du hast dieses Ticket übernommen.",
+    "unclaimDone": "Ticket freigegeben.",
+    "reopenDone": "Ticket wieder geöffnet.",
+    "deleteDone": "Das Ticket wird gelöscht.",
+    "addDone": "{user} hinzugefügt.",
+    "removeDone": "{user} entfernt.",
+    "renameDone": "Umbenannt in {name}."
+  },
+  "dm": {
+    "closedTitle": "Ticket #{number} geschlossen",
+    "closed": "Dein Ticket auf **{server}** wurde geschlossen. Das Transkript ist angehängt, wenn der Server es aktiviert hat.",
+    "reason": "Grund: {reason}",
+    "rate": "Wie zufrieden warst du mit der Hilfe? Wähle unten eine Bewertung.",
+    "thanks": "Danke für deine Bewertung: {stars}"
+  },
+  "autoclose": {
+    "warnTitle": "Inaktives Ticket",
+    "warn": "Seit {hours} h keine Nachricht. Dieses Ticket wird in 1 Stunde geschlossen, außer jemand schreibt hier oder klickt auf den Button.",
+    "reason": "Automatisch geschlossen wegen Inaktivität",
+    "kept": "{user} hat das Ticket offen gelassen."
+  },
+  "log": {
+    "ticket": "Ticket",
+    "owner": "Geöffnet von",
+    "by": "Aktion von",
+    "category": "Kategorie",
+    "claimed": "Übernommen von",
+    "user": "Mitglied",
+    "reason": "Grund",
+    "note": "Notiz",
+    "rating": "Bewertung",
+    "actions": {
+      "open": "Ticket #{number} geöffnet",
+      "close": "Ticket #{number} geschlossen",
+      "reopen": "Ticket #{number} wieder geöffnet",
+      "delete": "Ticket #{number} gelöscht",
+      "claim": "Ticket #{number} übernommen",
+      "unclaim": "Ticket #{number} freigegeben",
+      "add": "Mitglied zu Ticket #{number} hinzugefügt",
+      "remove": "Mitglied aus Ticket #{number} entfernt",
+      "note": "Team-Notiz zu Ticket #{number}",
+      "rate": "Ticket #{number} bewertet"
+    }
+  },
+  "stats": {
+    "title": "Ticket-Statistiken",
+    "open": "Offen",
+    "closed": "Geschlossen",
+    "lastWeek": "In den letzten 7 Tagen geöffnet",
+    "resolution": "Durchschnittliche Zeit bis zum Schließen",
+    "rating": "Durchschnittliche Bewertung",
+    "staff": "Meiste Übernahmen",
+    "categories": "Top-Kategorien"
+  },
+  "transcript": {
+    "title": "Ticket",
+    "server": "Server",
+    "channel": "Kanal",
+    "category": "Kategorie",
+    "owner": "Geöffnet von",
+    "claimed": "Übernommen von",
+    "opened": "Geöffnet",
+    "closed": "Geschlossen",
+    "closedBy": "Geschlossen von",
+    "reason": "Grund",
+    "messages": "Nachrichten",
+    "rating": "Bewertung",
+    "answers": "Formularantworten",
+    "notes": "Team-Notizen",
+    "edited": "bearbeitet",
+    "bot": "BOT",
+    "generated": "Erstellt am",
+    "empty": "Keine Nachrichten.",
+    "none": "Keine"
+  },
+  "errors": {
+    "unexpected": "Etwas ist schiefgelaufen. Versuche es gleich noch einmal; wenn es weiter passiert, schau in die Konsole des Bots.",
+    "botPermission": "Discord hat die Aktion abgelehnt: Dem Bot fehlt eine Berechtigung. Prüfe, dass seine Rolle Kanäle verwalten, Rollen verwalten, Private Threads erstellen und Nachrichten senden hat und über den Rollen steht, die sie verwaltet.",
+    "botMissing": "Dem Bot fehlen hier diese Berechtigungen: {perms}.",
+    "maxOpen": "Du hast schon {max} offene(s) Ticket(s): {channel}. Schließe es, bevor du ein neues öffnest.",
+    "threadChannel": "Tickets als privater Thread müssen aus einem Textkanal geöffnet werden.",
+    "categoryGone": "Diese Kategorie gibt es nicht mehr. Bitte das Team, ein neues Panel zu posten.",
+    "notTicket": "Dieser Befehl funktioniert nur in einem Ticket.",
+    "staffOnly": "Das darf nur das Team.",
+    "alreadyClosed": "Dieses Ticket ist schon geschlossen.",
+    "notClosed": "Dieses Ticket ist nicht geschlossen.",
+    "notOpen": "Dieses Ticket ist nicht offen.",
+    "alreadyYours": "Du hast dieses Ticket schon übernommen.",
+    "claimedBy": "Dieses Ticket wurde von {user} übernommen.",
+    "notClaimed": "Niemand hat dieses Ticket übernommen.",
+    "alreadyIn": "Dieses Mitglied hat schon Zugriff auf das Ticket.",
+    "notIn": "Dieses Mitglied wurde nicht zum Ticket hinzugefügt.",
+    "removeOwner": "Die Person, die das Ticket geöffnet hat, kann nicht entfernt werden.",
+    "notFound": "Ticket nicht gefunden.",
+    "alreadyRated": "Du hast dieses Ticket schon bewertet. Danke!",
+    "everyoneRole": "@everyone kann keine Team-Rolle sein.",
+    "nameFormat": "Das Format muss {number} enthalten, zum Beispiel ticket-{number} oder {category}-{number}.",
+    "nameInvalid": "Dieser Name enthält keine verwendbaren Zeichen.",
+    "emoji": "Nutze ein Standard-Emoji (zum Beispiel 🛠️) oder ein Server-Emoji (<:name:id>).",
+    "tooManyCategories": "Ein Server kann höchstens {max} Kategorien haben."
+  },
+  "commands": {
+    "help": { "description": "Listet die Befehle des Ticket-Bots auf" },
+    "setup": {
+      "description": "Ticket-Bot einrichten: Team-Rolle, Log-Kanal und Ticket-Typ",
+      "options": {
+        "staff_role": "Rolle, die Tickets beantwortet",
+        "log_channel": "Kanal für Logs und Transkripte",
+        "category": "Discord-Kategorie, in der die Ticket-Kanäle erstellt werden",
+        "mode": "Private Kanäle oder private Threads"
+      }
+    },
+    "config": {
+      "description": "Eine Einstellung des Ticket-Bots ändern",
+      "sub": {
+        "show": { "description": "Alle Einstellungen anzeigen" },
+        "language": { "description": "Sprache des Bots auf diesem Server", "options": { "value": "Sprache" } },
+        "staff-add": { "description": "Eine Team-Rolle hinzufügen", "options": { "role": "Rolle" } },
+        "staff-remove": { "description": "Eine Team-Rolle entfernen", "options": { "role": "Rolle" } },
+        "logs": { "description": "Log-Kanal (leer = Logs aus)", "options": { "channel": "Textkanal" } },
+        "transcripts": { "description": "Kanal für Transkripte (leer = Log-Kanal)", "options": { "channel": "Textkanal" } },
+        "parent": { "description": "Discord-Kategorie für Ticket-Kanäle (leer = keine)", "options": { "category": "Kategorie" } },
+        "mode": { "description": "Standard-Ticket-Typ: privater Kanal oder privater Thread", "options": { "value": "Typ" } },
+        "max-open": { "description": "Wie viele offene Tickets ein Mitglied haben kann", "options": { "value": "1 bis 10" } },
+        "auto-close": { "description": "Tickets schließen, die so viele Stunden inaktiv sind (0 = aus)", "options": { "hours": "Stunden (0 bis 720)" } },
+        "feedback": { "description": "Nach dem Schließen um eine Bewertung von 1 bis 5 Sternen bitten", "options": { "enabled": "An oder aus" } },
+        "dm-transcript": { "description": "Das Transkript per DM an das Mitglied senden", "options": { "enabled": "An oder aus" } },
+        "ping-staff": { "description": "Die Team-Rollen in neuen Tickets erwähnen", "options": { "enabled": "An oder aus" } },
+        "close-action": { "description": "Was mit dem Kanal passiert, wenn ein Ticket geschlossen wird", "options": { "value": "Aktion" } },
+        "name-format": { "description": "Name des Ticket-Kanals, mit {number}, {user} und {category}", "options": { "value": "Beispiel: ticket-{number}" } }
+      }
+    },
+    "category": {
+      "description": "Ticket-Kategorien verwalten",
+      "sub": {
+        "add": {
+          "description": "Eine Kategorie erstellen oder die mit demselben Namen aktualisieren",
+          "options": {
+            "name": "Name, der im Panel angezeigt wird",
+            "emoji": "Emoji des Buttons oder der Menüoption",
+            "description": "Kurze Beschreibung (Auswahlmenü)",
+            "staff_role": "Team-Rolle für diese Kategorie (Standard: Team des Servers)",
+            "parent": "Discord-Kategorie für ihre Ticket-Kanäle",
+            "mode": "Privater Kanal oder privater Thread (Standard: Servereinstellung)",
+            "questions": "Formularfragen, getrennt durch | (bis zu 5)",
+            "welcome": "Erste Nachricht des Tickets (\\n für eine neue Zeile)"
+          }
+        },
+        "remove": { "description": "Eine Kategorie entfernen", "options": { "name": "Kategorie" } },
+        "list": { "description": "Die Kategorien auflisten" }
+      }
+    },
+    "panel": {
+      "description": "Ein Ticket-Panel mit Buttons oder einem Auswahlmenü posten",
+      "options": {
+        "channel": "Wo es gepostet wird (Standard: hier)",
+        "style": "Buttons oder Auswahlmenü (Standard: Buttons bis 5 Kategorien)",
+        "title": "Titel des Panels",
+        "description": "Text des Panels (\\n für eine neue Zeile)",
+        "categories": "Anzuzeigende Kategorien, durch Kommas getrennt (Standard: alle)"
+      }
+    },
+    "ticket": {
+      "description": "Ticket-Aktionen",
+      "sub": {
+        "open": { "description": "Ein Ticket öffnen", "options": { "category": "Kategorie" } },
+        "close": { "description": "Dieses Ticket schließen", "options": { "reason": "Grund" } },
+        "claim": { "description": "Dieses Ticket übernehmen" },
+        "unclaim": { "description": "Dieses Ticket freigeben" },
+        "reopen": { "description": "Dieses geschlossene Ticket wieder öffnen" },
+        "add": { "description": "Einem Mitglied Zugriff auf dieses Ticket geben", "options": { "user": "Mitglied" } },
+        "remove": { "description": "Ein Mitglied aus diesem Ticket entfernen", "options": { "user": "Mitglied" } },
+        "rename": { "description": "Dieses Ticket umbenennen", "options": { "name": "Neuer Name" } },
+        "note": { "description": "Eine private Team-Notiz hinzufügen", "options": { "text": "Notiz" } },
+        "transcript": { "description": "Das HTML-Transkript dieses Tickets erhalten" },
+        "delete": { "description": "Dieses Ticket löschen (das Transkript bleibt in den Logs)" }
+      }
+    },
+    "stats": { "description": "Ticket-Statistiken dieses Servers" }
+  }
+}

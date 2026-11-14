@@ -1,0 +1,43 @@
+{
+  "name": "discord-ticket-bot",
+  "version": "1.0.0",
+  "description": "Free open-source Discord ticket bot (discord.js v14): ticket panels with buttons and select menus, categories, forms, claim, HTML transcripts, ratings, auto-close, logs, 5 languages. Self-hosted, JSON storage, Docker. Host it on ACLClouds.",
+  "main": "index.js",
+  "license": "MIT",
+  "author": "ACLClouds (https://aclclouds.com)",
+  "private": true,
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "start": "node index.js",
+    "dry-run": "node index.js --dry-run",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "discord.js": "^14.28.1",
+    "dotenv": "^18.0.10"
+  },
+  "keywords": [
+    "discord-ticket-bot",
+    "ticket-bot",
+    "discord-bot",
+    "discord-js",
+    "discordjs",
+    "discordjs-v14",
+    "discord-tickets",
+    "ticket-system",
+    "support-bot",
+    "transcript",
+    "html-transcript",
+    "self-hosted",
+    "open-source",
+    "nodejs",
+    "javascript"
+  ],
+  "homepage": "https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ACL-Cloud/discord-ticket-bot.git"
+  }
+}

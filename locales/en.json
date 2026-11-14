@@ -1,0 +1,302 @@
+{
+  "common": {
+    "none": "None",
+    "yes": "Yes",
+    "no": "No",
+    "off": "Off"
+  },
+  "choices": {
+    "channel": "Private channel",
+    "thread": "Private thread",
+    "inherit": "Server setting",
+    "keep": "Keep the channel (locked)",
+    "delete": "Delete the channel",
+    "buttons": "Buttons",
+    "menu": "Select menu"
+  },
+  "console": {
+    "starting": "Starting {name}: {commands} commands ({subcommands} with subcommands), default language {language}.",
+    "dryRun": "Dry run OK: configuration, translations and commands are valid. Data folder: {dir}. Set DISCORD_TOKEN and run \"npm start\" to go online.",
+    "noToken": "DISCORD_TOKEN is missing. Copy .env.example to .env and paste your bot token (Discord Developer Portal > your application > Bot > Reset Token).",
+    "badToken": "Discord rejected the token. Reset it in the Developer Portal (Bot > Reset Token), then update DISCORD_TOKEN.",
+    "intents": "Discord refused the Message Content intent. Turn on \"Message Content Intent\" in the Developer Portal (your application > Bot > Privileged Gateway Intents), save, then restart the bot.",
+    "ready": "Logged in as {tag}, on {guilds} server(s).",
+    "invite": "Invite link: {url}",
+    "commandsGuild": "{count} slash commands registered on {guild} (instant).",
+    "commandsGlobal": "{count} slash commands registered globally (they can take a few minutes to appear the first time).",
+    "commandsFailed": "Could not register the slash commands:",
+    "stopping": "Stopping ({signal}), saving data..."
+  },
+  "audit": {
+    "open": "Ticket #{number} opened by {user}",
+    "delete": "Ticket #{number} deleted"
+  },
+  "help": {
+    "title": "{name}: commands",
+    "intro": "Members open tickets from a panel. Staff answer, claim, close and reopen them. Start with `/setup`, add categories with `/category add`, then post a panel with `/panel`.",
+    "linksTitle": "Links",
+    "links": "Source code (MIT): {repo}\nFree bot hosting: {hosting}"
+  },
+  "setup": {
+    "title": "Ticket bot ready",
+    "done": "Staff role: {role}\nLog channel: {channel}\n\nNext steps:\n1. `/category add` to create categories (optional).\n2. `/panel` in the channel where members should open tickets.\n3. `/config show` to see every setting.",
+    "missing": "The bot is missing these permissions: {perms}. Give them to its role, or tickets will fail to open."
+  },
+  "config": {
+    "title": "Ticket settings",
+    "saved": "Saved.",
+    "default": "default",
+    "sameAsLogs": "Same as logs",
+    "hours": "after {hours} h without activity",
+    "fields": {
+      "language": "Language",
+      "mode": "Ticket type",
+      "maxOpen": "Open tickets per member",
+      "staff": "Staff roles",
+      "logs": "Log channel",
+      "transcripts": "Transcript channel",
+      "parent": "Discord category for tickets",
+      "autoClose": "Auto-close",
+      "feedback": "Ask for a rating",
+      "dmTranscript": "Send transcript by DM",
+      "pingStaff": "Ping staff on new tickets",
+      "closeAction": "When a ticket is closed",
+      "nameFormat": "Channel name"
+    }
+  },
+  "category": {
+    "empty": "No category yet. Panels show a single \"Open a ticket\" button. Create one with `/category add`.",
+    "listTitle": "Ticket categories",
+    "staff": "Staff",
+    "serverStaff": "server staff roles",
+    "mode": "Type",
+    "parent": "Discord category",
+    "questions": "Form",
+    "created": "Category **{name}** created. Post a new panel with `/panel` to show it.",
+    "updated": "Category **{name}** updated. Panels already posted pick up the change on the next click.",
+    "removed": "Category **{name}** removed. Post a new panel with `/panel` to update the buttons."
+  },
+  "panel": {
+    "title": "Support",
+    "description": "Need help? Press the button below to open a private ticket with the staff.",
+    "descriptionCategories": "Need help? Choose the topic of your request below to open a private ticket with the staff.",
+    "button": "Open a ticket",
+    "placeholder": "Choose a topic",
+    "pickTitle": "Open a ticket",
+    "pick": "Choose the topic of your request.",
+    "sent": "Panel posted in {channel}."
+  },
+  "modal": {
+    "title": "New ticket: {category}",
+    "closeTitle": "Close the ticket",
+    "closeLabel": "Reason (optional)"
+  },
+  "buttons": {
+    "close": "Close",
+    "claim": "Claim",
+    "unclaim": "Release",
+    "reopen": "Reopen",
+    "transcript": "Transcript",
+    "delete": "Delete",
+    "keep": "Keep it open"
+  },
+  "ticket": {
+    "title": "Ticket #{number}",
+    "topic": "Ticket #{number} of {user} - {category}",
+    "welcome": "Hello {user}, thanks for reaching out. Describe your request in as much detail as you can: a staff member will answer here soon.",
+    "categoryFooter": "Category: {category}",
+    "opened": "Your ticket is open: {channel}",
+    "claimed": "{user} is now taking care of this ticket.",
+    "unclaimed": "{user} released this ticket. Any staff member can take it.",
+    "closedTitle": "Ticket closed",
+    "closedBy": "Closed by {user}.",
+    "reason": "Reason: {reason}",
+    "deleting": "This channel will be deleted in a few seconds.",
+    "reopenedTitle": "Ticket reopened",
+    "reopenedBy": "Reopened by {user}.",
+    "added": "{user} was added to the ticket by {by}.",
+    "removed": "{user} was removed from the ticket by {by}.",
+    "transcriptReady": "Transcript of {count} messages.",
+    "noteSaved": "Note saved. It is visible only to staff (logs and staff transcript).",
+    "closeDone": "Ticket closed.",
+    "claimDone": "You claimed this ticket.",
+    "unclaimDone": "Ticket released.",
+    "reopenDone": "Ticket reopened.",
+    "deleteDone": "The ticket will be deleted.",
+    "addDone": "{user} added.",
+    "removeDone": "{user} removed.",
+    "renameDone": "Renamed to {name}."
+  },
+  "dm": {
+    "closedTitle": "Ticket #{number} closed",
+    "closed": "Your ticket on **{server}** was closed. The transcript is attached when the server enabled it.",
+    "reason": "Reason: {reason}",
+    "rate": "How was the help you received? Choose a rating below.",
+    "thanks": "Thanks for your rating: {stars}"
+  },
+  "autoclose": {
+    "warnTitle": "Inactive ticket",
+    "warn": "No message for {hours} h. This ticket will close in 1 hour unless someone writes here or presses the button.",
+    "reason": "Closed automatically after inactivity",
+    "kept": "{user} kept the ticket open."
+  },
+  "log": {
+    "ticket": "Ticket",
+    "owner": "Opened by",
+    "by": "Action by",
+    "category": "Category",
+    "claimed": "Claimed by",
+    "user": "Member",
+    "reason": "Reason",
+    "note": "Note",
+    "rating": "Rating",
+    "actions": {
+      "open": "Ticket #{number} opened",
+      "close": "Ticket #{number} closed",
+      "reopen": "Ticket #{number} reopened",
+      "delete": "Ticket #{number} deleted",
+      "claim": "Ticket #{number} claimed",
+      "unclaim": "Ticket #{number} released",
+      "add": "Member added to ticket #{number}",
+      "remove": "Member removed from ticket #{number}",
+      "note": "Staff note on ticket #{number}",
+      "rate": "Ticket #{number} rated"
+    }
+  },
+  "stats": {
+    "title": "Ticket statistics",
+    "open": "Open",
+    "closed": "Closed",
+    "lastWeek": "Opened in the last 7 days",
+    "resolution": "Average time to close",
+    "rating": "Average rating",
+    "staff": "Most claims",
+    "categories": "Top categories"
+  },
+  "transcript": {
+    "title": "Ticket",
+    "server": "Server",
+    "channel": "Channel",
+    "category": "Category",
+    "owner": "Opened by",
+    "claimed": "Claimed by",
+    "opened": "Opened",
+    "closed": "Closed",
+    "closedBy": "Closed by",
+    "reason": "Reason",
+    "messages": "Messages",
+    "rating": "Rating",
+    "answers": "Form answers",
+    "notes": "Staff notes",
+    "edited": "edited",
+    "bot": "BOT",
+    "generated": "Generated on",
+    "empty": "No messages.",
+    "none": "None"
+  },
+  "errors": {
+    "unexpected": "Something went wrong. Try again in a moment; if it keeps happening, check the bot console.",
+    "botPermission": "Discord refused the action: the bot is missing a permission. Check that its role has Manage Channels, Manage Roles, Create Private Threads and Send Messages, and that the role sits above the roles it manages.",
+    "botMissing": "The bot is missing these permissions here: {perms}.",
+    "maxOpen": "You already have {max} open ticket(s): {channel}. Close it before opening a new one.",
+    "threadChannel": "Private thread tickets must be opened from a text channel.",
+    "categoryGone": "This category does not exist anymore. Ask the staff to post a new panel.",
+    "notTicket": "This command works only inside a ticket.",
+    "staffOnly": "Only the staff can do that.",
+    "alreadyClosed": "This ticket is already closed.",
+    "notClosed": "This ticket is not closed.",
+    "notOpen": "This ticket is not open.",
+    "alreadyYours": "You already claimed this ticket.",
+    "claimedBy": "This ticket is claimed by {user}.",
+    "notClaimed": "Nobody has claimed this ticket.",
+    "alreadyIn": "This member already has access to the ticket.",
+    "notIn": "This member was not added to the ticket.",
+    "removeOwner": "The person who opened the ticket cannot be removed.",
+    "notFound": "Ticket not found.",
+    "alreadyRated": "You already rated this ticket. Thanks!",
+    "everyoneRole": "@everyone cannot be a staff role.",
+    "nameFormat": "The format must contain {number}, for example ticket-{number} or {category}-{number}.",
+    "nameInvalid": "This name has no usable characters.",
+    "emoji": "Use a standard emoji (for example 🛠️) or a server emoji (<:name:id>).",
+    "tooManyCategories": "A server can have at most {max} categories."
+  },
+  "commands": {
+    "help": { "description": "List the commands of the ticket bot" },
+    "setup": {
+      "description": "Set up the ticket bot: staff role, log channel and ticket type",
+      "options": {
+        "staff_role": "Role that answers tickets",
+        "log_channel": "Channel for logs and transcripts",
+        "category": "Discord category where ticket channels are created",
+        "mode": "Private channels or private threads"
+      }
+    },
+    "config": {
+      "description": "Change a setting of the ticket bot",
+      "sub": {
+        "show": { "description": "Show every setting" },
+        "language": { "description": "Language of the bot on this server", "options": { "value": "Language" } },
+        "staff-add": { "description": "Add a staff role", "options": { "role": "Role" } },
+        "staff-remove": { "description": "Remove a staff role", "options": { "role": "Role" } },
+        "logs": { "description": "Log channel (empty to turn logs off)", "options": { "channel": "Text channel" } },
+        "transcripts": { "description": "Channel for transcripts (empty = log channel)", "options": { "channel": "Text channel" } },
+        "parent": { "description": "Discord category for ticket channels (empty = none)", "options": { "category": "Category" } },
+        "mode": { "description": "Default ticket type: private channel or private thread", "options": { "value": "Type" } },
+        "max-open": { "description": "How many open tickets a member can have", "options": { "value": "1 to 10" } },
+        "auto-close": { "description": "Close tickets inactive for this many hours (0 = off)", "options": { "hours": "Hours (0 to 720)" } },
+        "feedback": { "description": "Ask the member for a 1 to 5 star rating after closing", "options": { "enabled": "On or off" } },
+        "dm-transcript": { "description": "Send the transcript to the member by DM", "options": { "enabled": "On or off" } },
+        "ping-staff": { "description": "Mention the staff roles in new tickets", "options": { "enabled": "On or off" } },
+        "close-action": { "description": "What happens to the channel when a ticket is closed", "options": { "value": "Action" } },
+        "name-format": { "description": "Ticket channel name, with {number}, {user} and {category}", "options": { "value": "Example: ticket-{number}" } }
+      }
+    },
+    "category": {
+      "description": "Manage ticket categories",
+      "sub": {
+        "add": {
+          "description": "Create a category, or update the one with the same name",
+          "options": {
+            "name": "Name shown on the panel",
+            "emoji": "Emoji of the button or menu option",
+            "description": "Short description (select menu)",
+            "staff_role": "Staff role for this category (default: server staff)",
+            "parent": "Discord category for its ticket channels",
+            "mode": "Private channel or private thread (default: server setting)",
+            "questions": "Form questions, separated by | (up to 5)",
+            "welcome": "First message of the ticket (\\n for a new line)"
+          }
+        },
+        "remove": { "description": "Remove a category", "options": { "name": "Category" } },
+        "list": { "description": "List the categories" }
+      }
+    },
+    "panel": {
+      "description": "Post a ticket panel with buttons or a select menu",
+      "options": {
+        "channel": "Where to post it (default: here)",
+        "style": "Buttons or select menu (default: buttons up to 5 categories)",
+        "title": "Panel title",
+        "description": "Panel text (\\n for a new line)",
+        "categories": "Categories to show, separated by commas (default: all)"
+      }
+    },
+    "ticket": {
+      "description": "Ticket actions",
+      "sub": {
+        "open": { "description": "Open a ticket", "options": { "category": "Category" } },
+        "close": { "description": "Close this ticket", "options": { "reason": "Reason" } },
+        "claim": { "description": "Take charge of this ticket" },
+        "unclaim": { "description": "Release this ticket" },
+        "reopen": { "description": "Reopen this closed ticket" },
+        "add": { "description": "Give a member access to this ticket", "options": { "user": "Member" } },
+        "remove": { "description": "Remove a member from this ticket", "options": { "user": "Member" } },
+        "rename": { "description": "Rename this ticket", "options": { "name": "New name" } },
+        "note": { "description": "Add a private staff note", "options": { "text": "Note" } },
+        "transcript": { "description": "Get the HTML transcript of this ticket" },
+        "delete": { "description": "Delete this ticket (the transcript is kept in the logs)" }
+      }
+    },
+    "stats": { "description": "Ticket statistics of this server" }
+  }
+}
