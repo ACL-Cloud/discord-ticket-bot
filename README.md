@@ -1,4 +1,4 @@
-<p align="center"><a href="https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96" height="96"></a></p>
+<p align="center"><a href="https://aclclouds.com/en/bots"><img src="https://raw.githubusercontent.com/ACL-Cloud/.github/main/profile/assets/aclclouds-logo.png" alt="ACLClouds" width="96" height="96"></a></p>
 
 **English** · [Français](https://github.com/ACL-Cloud/bot-ticket-discord) · [Español](https://github.com/ACL-Cloud/bot-de-tickets-discord) · [Deutsch](https://github.com/ACL-Cloud/discord-ticket-bot-deutsch) · [Português](https://github.com/ACL-Cloud/bot-ticket-discord-portugues)
 
@@ -10,7 +10,7 @@ A free, open-source **Discord ticket bot** you host yourself. Members open a pri
 [![Node.js 20+](https://img.shields.io/badge/node-%3E%3D20-339933.svg)](https://nodejs.org/)
 [![discord.js v14](https://img.shields.io/badge/discord.js-v14-5865F2.svg)](https://discord.js.org/)
 
-[![Host on ACLClouds](https://img.shields.io/badge/Host%20it%20on-ACLClouds-1f5fbf?style=for-the-badge)](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot)
+[![Host on ACLClouds](https://img.shields.io/badge/Host%20it%20on-ACLClouds-1f5fbf?style=for-the-badge)](https://aclclouds.com/en/bots)
 
 ## Contents
 
@@ -91,9 +91,9 @@ Put the bot's role above the staff roles in **Server Settings > Roles**.
 
 ## Host it on ACLClouds
 
-[ACLClouds](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot) hosts Discord bots, including a free plan. This bot is small enough to run on it.
+[ACLClouds](https://aclclouds.com/en/bots) hosts Discord bots, including a free plan. This bot is small enough to run on it.
 
-[![Host on ACLClouds](https://img.shields.io/badge/Host%20it%20on-ACLClouds-1f5fbf?style=for-the-badge)](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot)
+[![Host on ACLClouds](https://img.shields.io/badge/Host%20it%20on-ACLClouds-1f5fbf?style=for-the-badge)](https://aclclouds.com/en/bots)
 
 | Free bot plan | |
 | --- | --- |
@@ -106,7 +106,7 @@ Put the bot's role above the staff roles in **Server Settings > Roles**.
 
 ### 1. Create the bot
 
-1. Create an account on [aclclouds.com](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot), or log in.
+1. Create an account on [aclclouds.com](https://aclclouds.com/en/bots), or log in.
 2. In your client area, open **Discord bots** and click **Create a bot**.
 3. Pick the **Free offer**, the **Node.js** technology, enter a service name (for example "Ticket bot") and click **Create for free**. No payment is asked.
 
@@ -145,7 +145,7 @@ Open the invite link if the bot is not on your server yet, then go to [Set up th
 
 - Renew the free bot every 4 days from the **Settings** tab (button **Renew**, available in the last 2 days).
 - Before replacing the code with a .zip, download the `data/` folder from the **Files** tab: it holds your settings and tickets.
-- Need more room or no renewal? Paid bot plans are listed on the [bot hosting page](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot).
+- Need more room or no renewal? Paid bot plans are listed on the [bot hosting page](https://aclclouds.com/en/bots).
 
 ## Run it on your computer, a VPS or Docker
 
@@ -326,7 +326,7 @@ Transcripts are not stored by the bot: they are sent as HTML files to Discord (t
 
 ### How do I make a ticket bot on Discord for free?
 
-Create a Discord application, put this bot's code on a host and paste the token (see [Quick start](#quick-start-5-minutes)). The code is free (MIT) and the [ACLClouds free bot plan](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot) runs it at no cost.
+Create a Discord application, put this bot's code on a host and paste the token (see [Quick start](#quick-start-5-minutes)). The code is free (MIT) and the [ACLClouds free bot plan](https://aclclouds.com/en/bots) runs it at no cost.
 
 ### The slash commands do not appear
 
@@ -388,4 +388,4 @@ test/                    node:test tests
 
 ## License
 
-[MIT](LICENSE). Made by [ACLClouds](https://aclclouds.com/en/bots?utm_source=github&utm_medium=readme&utm_campaign=discord-ticket-bot), host for Discord bots, game servers and VPS.
+[MIT](LICENSE). Made by [ACLClouds](https://aclclouds.com/en/bots), host for Discord bots, game servers and VPS.
