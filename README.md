@@ -27,6 +27,7 @@ A free, open-source **Discord ticket bot** you host yourself. Members open a pri
 - [Data and backups](#data-and-backups)
 - [FAQ](#faq)
 - [Contributing](#contributing)
+- [Related](#related)
 - [License](#license)
 
 ## Features
@@ -385,6 +386,11 @@ src/tickets/             ticket logic, transcripts, logs, auto-close, stats
 locales/                 translations (en, fr, es, de, pt)
 test/                    node:test tests
 ```
+
+## Related
+
+- [minecraft-discord-bot](https://github.com/ACL-Cloud/minecraft-discord-bot): live Minecraft server status, player list and chat bridge in Discord
+- [discord-ai-chatbot](https://github.com/ACL-Cloud/discord-ai-chatbot): an AI chatbot for your Discord server with OpenAI, Anthropic, Gemini or a local Ollama model
 
 ## License
 
