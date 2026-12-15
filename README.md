@@ -194,6 +194,8 @@ docker compose up -d --build
 docker compose logs -f
 ```
 
+Tickets and settings are kept in the `ticket-bot-data` Docker volume. To back them up: `docker compose cp ticket-bot:/app/data ./data-backup`.
+
 The `data/` folder is mounted as a volume, so tickets survive updates. Without compose:
 
 ```bash

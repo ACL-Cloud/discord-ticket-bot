@@ -4,5 +4,9 @@ services:
     restart: unless-stopped
     env_file: .env
     volumes:
-      - ./data:/app/data
+      # Named volume: Docker creates it owned by the image's non-root user (a ./data bind mount would be root-owned and not writable).
+      - ticket-bot-data:/app/data
     mem_limit: 256m
+
+volumes:
+  ticket-bot-data:
