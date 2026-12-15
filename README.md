@@ -391,6 +391,7 @@ test/                    node:test tests
 
 - [minecraft-discord-bot](https://github.com/ACL-Cloud/minecraft-discord-bot): live Minecraft server status, player list and chat bridge in Discord
 - [discord-ai-chatbot](https://github.com/ACL-Cloud/discord-ai-chatbot): an AI chatbot for your Discord server with OpenAI, Anthropic, Gemini or a local Ollama model
+- [discord-giveaway-bot](https://github.com/ACL-Cloud/discord-giveaway-bot): giveaways with button entries, role and account-age requirements, bonus entries and fair draws
 
 ## License
 
